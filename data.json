@@ -1042,5 +1042,11 @@
       }
     ],
     "bg": "#d6c8b6"
+  },
+  "parisianwinter": {
+    "name": "parisian winter",
+    "tagline": "classy winter outfits, paris mood",
+    "bg": "#ece4d6",
+    "outfits": []
   }
 }
