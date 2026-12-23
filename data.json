@@ -1,642 +1,1046 @@
 {
- "lumiereprivate": {
-  "name": "lumière",
-  "tagline": "russian chic outfit ideas",
-  "outfits": [
-   {
-    "img": "/lumiereprivate/outfit1.jpg",
-    "items": [
-     {
-      "label": "black cropped faux fur jacket",
-      "url": "https://www.amazon.com/dp/B0BKL47FT7?tag=lumiereprivate-20"
-     },
-     {
-      "label": "cream faux fur bucket hat",
-      "url": "https://www.amazon.com/dp/B0DB12N1SK?tag=lumiereprivate-20"
-     },
-     {
-      "label": "black fitted turtleneck",
-      "url": "https://www.amazon.com/dp/B07QGB9B9Z?tag=lumiereprivate-20"
-     },
-     {
-      "label": "faux leather leggings",
-      "url": "https://www.amazon.com/dp/B07Z9Q698T?tag=lumiereprivate-20"
-     },
-     {
-      "label": "black suede over-the-knee boots",
-      "url": "https://www.amazon.com/dp/B0756SS7HN?tag=lumiereprivate-20"
-     }
+  "lumiereprivate": {
+    "name": "lumière",
+    "tagline": "russian chic outfit ideas",
+    "outfits": [
+      {
+        "img": "/lumiereprivate/outfit1.jpg",
+        "items": [
+          {
+            "label": "black cropped faux fur jacket",
+            "url": "https://www.amazon.com/dp/B0BKL47FT7?tag=lumiereprivate-20"
+          },
+          {
+            "label": "cream faux fur bucket hat",
+            "url": "https://www.amazon.com/dp/B0DB12N1SK?tag=lumiereprivate-20"
+          },
+          {
+            "label": "black fitted turtleneck",
+            "url": "https://www.amazon.com/dp/B07QGB9B9Z?tag=lumiereprivate-20"
+          },
+          {
+            "label": "faux leather leggings",
+            "url": "https://www.amazon.com/dp/B07Z9Q698T?tag=lumiereprivate-20"
+          },
+          {
+            "label": "black suede over-the-knee boots",
+            "url": "https://www.amazon.com/dp/B0756SS7HN?tag=lumiereprivate-20"
+          }
+        ],
+        "title": "the cropped fur"
+      },
+      {
+        "img": "/lumiereprivate/outfit2.jpg",
+        "items": [
+          {
+            "label": "faux leather coat with fur collar",
+            "url": "https://www.amazon.com/dp/B0FLP4MDHC?tag=lumiereprivate-20"
+          },
+          {
+            "label": "black faux fur ushanka",
+            "url": "https://www.amazon.com/dp/B0CCR7JLPZ?tag=lumiereprivate-20"
+          },
+          {
+            "label": "cream cable-knit turtleneck",
+            "url": "https://www.amazon.com/dp/B07QD3286M?tag=lumiereprivate-20"
+          },
+          {
+            "label": "matte faux leather leggings",
+            "url": "https://www.amazon.com/dp/B0DGG133JP?tag=lumiereprivate-20"
+          },
+          {
+            "label": "black suede knee-high boots",
+            "url": "https://www.amazon.com/dp/B072Y7G7Z8?tag=lumiereprivate-20"
+          }
+        ],
+        "title": "leather & ushanka"
+      },
+      {
+        "img": "/lumiereprivate/outfit3.jpg",
+        "items": [
+          {
+            "label": "black suede belted coat with fur trim",
+            "url": "https://www.amazon.com/dp/B0DCS8M8HV?tag=lumiereprivate-20"
+          },
+          {
+            "label": "tan cossack faux fur hat",
+            "url": "https://www.amazon.com/dp/B07GF4CDPG?tag=lumiereprivate-20"
+          },
+          {
+            "label": "faux leather leggings",
+            "url": "https://www.amazon.com/dp/B07Z9Q698T?tag=lumiereprivate-20"
+          },
+          {
+            "label": "black block-heel knee boots",
+            "url": "https://www.amazon.com/dp/B07G3WRY7T?tag=lumiereprivate-20"
+          },
+          {
+            "label": "black leather gloves",
+            "url": "https://www.amazon.com/dp/B077CNN97N?tag=lumiereprivate-20"
+          }
+        ],
+        "title": "suede & cossack hat"
+      },
+      {
+        "img": "/lumiereprivate/outfit4.jpg",
+        "items": [
+          {
+            "label": "long brown faux fur coat",
+            "url": "https://www.amazon.com/dp/B0HQ6DNYPB?tag=lumiereprivate-20"
+          },
+          {
+            "label": "black fitted turtleneck",
+            "url": "https://www.amazon.com/dp/B07QGB9B9Z?tag=lumiereprivate-20"
+          },
+          {
+            "label": "faux leather leggings",
+            "url": "https://www.amazon.com/dp/B07Z9Q698T?tag=lumiereprivate-20"
+          },
+          {
+            "label": "black suede over-the-knee boots",
+            "url": "https://www.amazon.com/dp/B0756SS7HN?tag=lumiereprivate-20"
+          },
+          {
+            "label": "black faux fur collar scarf",
+            "url": "https://www.amazon.com/dp/B07RVNRWFN?tag=lumiereprivate-20"
+          }
+        ],
+        "title": "the long brown fur"
+      },
+      {
+        "img": "/lumiereprivate/outfit5.jpg",
+        "title": "long fur coat & leather",
+        "items": [
+          {
+            "label": "long faux fur coat",
+            "url": "https://www.amazon.com/dp/B0HQ6DNYPB?tag=lumiereprivate-20"
+          },
+          {
+            "label": "black turtleneck",
+            "url": "https://www.amazon.com/dp/B07QGB9B9Z?tag=lumiereprivate-20"
+          },
+          {
+            "label": "faux leather leggings",
+            "url": "https://www.amazon.com/dp/B07Z9Q698T?tag=lumiereprivate-20"
+          },
+          {
+            "label": "knee-high block heel boots",
+            "url": "https://www.amazon.com/dp/B07G3WRY7T?tag=lumiereprivate-20"
+          },
+          {
+            "label": "leather gloves",
+            "url": "https://www.amazon.com/dp/B077CNN97N?tag=lumiereprivate-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumiereprivate/outfit6.jpg",
+        "title": "leather coat & ushanka",
+        "items": [
+          {
+            "label": "faux leather fur-collar coat",
+            "url": "https://www.amazon.com/dp/B0FLP4MDHC?tag=lumiereprivate-20"
+          },
+          {
+            "label": "cable turtleneck",
+            "url": "https://www.amazon.com/dp/B07QD3286M?tag=lumiereprivate-20"
+          },
+          {
+            "label": "matte leather leggings",
+            "url": "https://www.amazon.com/dp/B0DGG133JP?tag=lumiereprivate-20"
+          },
+          {
+            "label": "over-the-knee boots",
+            "url": "https://www.amazon.com/dp/B0756SS7HN?tag=lumiereprivate-20"
+          },
+          {
+            "label": "ushanka fur hat",
+            "url": "https://www.amazon.com/dp/B0CCR7JLPZ?tag=lumiereprivate-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumiereprivate/outfit7.jpg",
+        "title": "cropped fur & slouch boots",
+        "items": [
+          {
+            "label": "cropped faux fur jacket",
+            "url": "https://www.amazon.com/dp/B0BKL47FT7?tag=lumiereprivate-20"
+          },
+          {
+            "label": "black turtleneck",
+            "url": "https://www.amazon.com/dp/B07QGB9B9Z?tag=lumiereprivate-20"
+          },
+          {
+            "label": "faux leather leggings",
+            "url": "https://www.amazon.com/dp/B07Z9Q698T?tag=lumiereprivate-20"
+          },
+          {
+            "label": "slouch over-the-knee flats",
+            "url": "https://www.amazon.com/dp/B01G991Q6W?tag=lumiereprivate-20"
+          },
+          {
+            "label": "furry bucket hat",
+            "url": "https://www.amazon.com/dp/B0DB12N1SK?tag=lumiereprivate-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumiereprivate/outfit8.jpg",
+        "title": "camel belted coat & cossack",
+        "items": [
+          {
+            "label": "belted fur-collar coat",
+            "url": "https://www.amazon.com/dp/B0DCS8M8HV?tag=lumiereprivate-20"
+          },
+          {
+            "label": "cable turtleneck",
+            "url": "https://www.amazon.com/dp/B07QD3286M?tag=lumiereprivate-20"
+          },
+          {
+            "label": "matte leggings",
+            "url": "https://www.amazon.com/dp/B0DGG133JP?tag=lumiereprivate-20"
+          },
+          {
+            "label": "knee-high chunky boots",
+            "url": "https://www.amazon.com/dp/B072Y7G7Z8?tag=lumiereprivate-20"
+          },
+          {
+            "label": "cossack fur hat",
+            "url": "https://www.amazon.com/dp/B07GF4CDPG?tag=lumiereprivate-20"
+          }
+        ]
+      }
     ],
-    "title": "the cropped fur"
-   },
-   {
-    "img": "/lumiereprivate/outfit2.jpg",
-    "items": [
-     {
-      "label": "faux leather coat with fur collar",
-      "url": "https://www.amazon.com/dp/B0FLP4MDHC?tag=lumiereprivate-20"
-     },
-     {
-      "label": "black faux fur ushanka",
-      "url": "https://www.amazon.com/dp/B0CCR7JLPZ?tag=lumiereprivate-20"
-     },
-     {
-      "label": "cream cable-knit turtleneck",
-      "url": "https://www.amazon.com/dp/B07QD3286M?tag=lumiereprivate-20"
-     },
-     {
-      "label": "matte faux leather leggings",
-      "url": "https://www.amazon.com/dp/B0DGG133JP?tag=lumiereprivate-20"
-     },
-     {
-      "label": "black suede knee-high boots",
-      "url": "https://www.amazon.com/dp/B072Y7G7Z8?tag=lumiereprivate-20"
-     }
+    "bg": "#c9b9a7"
+  },
+  "lumiereprive": {
+    "name": "lumière",
+    "tagline": "old money outfit ideas",
+    "outfits": [
+      {
+        "img": "/lumiereprive/outfit1.jpg",
+        "title": "camel coat & satin",
+        "items": [
+          {
+            "label": "camel wool coat",
+            "url": "https://www.amazon.com/dp/B0DBVX8G3F?tag=lumiereprive-20"
+          },
+          {
+            "label": "champagne satin midi skirt",
+            "url": "https://www.amazon.com/dp/B0GKWPYFBZ?tag=lumiereprive-20"
+          },
+          {
+            "label": "cream knit turtleneck",
+            "url": "https://www.amazon.com/dp/B0F9L1Y3JS?tag=lumiereprive-20"
+          },
+          {
+            "label": "pearl necklace",
+            "url": "https://www.amazon.com/dp/B073P9HHBH?tag=lumiereprive-20"
+          },
+          {
+            "label": "navy kitten heels",
+            "url": "https://www.amazon.com/dp/B0CQN4YF3L?tag=lumiereprive-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumiereprive/outfit2.jpg",
+        "title": "black velvet evening",
+        "items": [
+          {
+            "label": "black velvet midi dress",
+            "url": "https://www.amazon.com/dp/B0CMQLGHKY?tag=lumiereprive-20"
+          },
+          {
+            "label": "satin opera gloves",
+            "url": "https://www.amazon.com/dp/B072M4JKCP?tag=lumiereprive-20"
+          },
+          {
+            "label": "pearl stud earrings",
+            "url": "https://www.amazon.com/dp/B071DZ3KYC?tag=lumiereprive-20"
+          },
+          {
+            "label": "black slingback kitten heels",
+            "url": "https://www.amazon.com/dp/B09YH6FV6V?tag=lumiereprive-20"
+          },
+          {
+            "label": "tan top-handle bag",
+            "url": "https://www.amazon.com/dp/B0GCVNR33Y?tag=lumiereprive-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumiereprive/outfit3.jpg",
+        "title": "champagne slip & fur",
+        "items": [
+          {
+            "label": "champagne satin slip dress",
+            "url": "https://www.amazon.com/dp/B0C27BCG1X?tag=lumiereprive-20"
+          },
+          {
+            "label": "black faux fur collar coat",
+            "url": "https://www.amazon.com/dp/B0DSPVNXD5?tag=lumiereprive-20"
+          },
+          {
+            "label": "satin opera gloves",
+            "url": "https://www.amazon.com/dp/B072M4JKCP?tag=lumiereprive-20"
+          },
+          {
+            "label": "pearl stud earrings",
+            "url": "https://www.amazon.com/dp/B071DZ3KYC?tag=lumiereprive-20"
+          },
+          {
+            "label": "black slingback heels",
+            "url": "https://www.amazon.com/dp/B0CNVHB128?tag=lumiereprive-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumiereprive/outfit4.jpg",
+        "title": "black satin & pearls",
+        "items": [
+          {
+            "label": "black fur shawl collar coat",
+            "url": "https://www.amazon.com/dp/B0FSRZB7SL?tag=lumiereprive-20"
+          },
+          {
+            "label": "black fitted turtleneck",
+            "url": "https://www.amazon.com/dp/B07QD31RD4?tag=lumiereprive-20"
+          },
+          {
+            "label": "black satin maxi skirt",
+            "url": "https://www.amazon.com/dp/B0C6QZ72RY?tag=lumiereprive-20"
+          },
+          {
+            "label": "pearl necklace",
+            "url": "https://www.amazon.com/dp/B073P9HHBH?tag=lumiereprive-20"
+          },
+          {
+            "label": "black slingback kitten heels",
+            "url": "https://www.amazon.com/dp/B09YH6FV6V?tag=lumiereprive-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumiereprive/outfit5.jpg",
+        "title": "cable knit & satin",
+        "items": [
+          {
+            "label": "cream cable-knit sweater",
+            "url": "https://www.amazon.com/dp/B07QC4H63J?tag=lumiereprive-20"
+          },
+          {
+            "label": "satin midi skirt",
+            "url": "https://www.amazon.com/dp/B09QPXMP1P?tag=lumiereprive-20"
+          },
+          {
+            "label": "chunky platform loafers",
+            "url": "https://www.amazon.com/dp/B0CB5YJ8Z4?tag=lumiereprive-20"
+          },
+          {
+            "label": "structured top-handle satchel",
+            "url": "https://www.amazon.com/dp/B075JCYWJY?tag=lumiereprive-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumiereprive/outfit6.jpg",
+        "title": "trench & fur collar",
+        "items": [
+          {
+            "label": "trench coat with faux fur collar",
+            "url": "https://www.amazon.com/dp/B0DSPVNXD5?tag=lumiereprive-20"
+          },
+          {
+            "label": "fine-knit turtleneck",
+            "url": "https://www.amazon.com/dp/B0F9L1Y3JS?tag=lumiereprive-20"
+          },
+          {
+            "label": "ivory satin midi skirt",
+            "url": "https://www.amazon.com/dp/B0GKWPYFBZ?tag=lumiereprive-20"
+          },
+          {
+            "label": "slingback kitten heels",
+            "url": "https://www.amazon.com/dp/B09YH6FV6V?tag=lumiereprive-20"
+          },
+          {
+            "label": "freshwater pearl necklace",
+            "url": "https://www.amazon.com/dp/B073P9HHBH?tag=lumiereprive-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumiereprive/outfit7.jpg",
+        "title": "fur shawl evening",
+        "items": [
+          {
+            "label": "wool coat with faux fur shawl collar",
+            "url": "https://www.amazon.com/dp/B0FSRZB7SL?tag=lumiereprive-20"
+          },
+          {
+            "label": "satin slip midi dress",
+            "url": "https://www.amazon.com/dp/B0C27BCG1X?tag=lumiereprive-20"
+          },
+          {
+            "label": "slingback stiletto pumps",
+            "url": "https://www.amazon.com/dp/B0CNVHB128?tag=lumiereprive-20"
+          },
+          {
+            "label": "pearl stud earrings",
+            "url": "https://www.amazon.com/dp/B071DZ3KYC?tag=lumiereprive-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumiereprive/outfit8.jpg",
+        "title": "camel coat & brown satin",
+        "items": [
+          {
+            "label": "long camel wool coat",
+            "url": "https://www.amazon.com/dp/B0DBVX8G3F?tag=lumiereprive-20"
+          },
+          {
+            "label": "lightweight turtleneck",
+            "url": "https://www.amazon.com/dp/B07QD31RD4?tag=lumiereprive-20"
+          },
+          {
+            "label": "satin maxi skirt",
+            "url": "https://www.amazon.com/dp/B0C6QZ72RY?tag=lumiereprive-20"
+          },
+          {
+            "label": "pointed-toe kitten heels",
+            "url": "https://www.amazon.com/dp/B0CQN4YF3L?tag=lumiereprive-20"
+          },
+          {
+            "label": "top-handle bag",
+            "url": "https://www.amazon.com/dp/B0GCVNR33Y?tag=lumiereprive-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumiereprive/outfit9.jpg",
+        "title": "burgundy velvet evening",
+        "items": [
+          {
+            "label": "velvet cocktail dress",
+            "url": "https://www.amazon.com/dp/B0CMQLGHKY?tag=lumiereprive-20"
+          },
+          {
+            "label": "satin opera gloves",
+            "url": "https://www.amazon.com/dp/B072M4JKCP?tag=lumiereprive-20"
+          },
+          {
+            "label": "pearl necklace",
+            "url": "https://www.amazon.com/dp/B073P9HHBH?tag=lumiereprive-20"
+          },
+          {
+            "label": "slingback stiletto pumps",
+            "url": "https://www.amazon.com/dp/B0CNVHB128?tag=lumiereprive-20"
+          },
+          {
+            "label": "faux fur collar scarf",
+            "url": "https://www.amazon.com/dp/B07RVNRWFN?tag=lumiereprive-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumiereprive/outfit10.jpg",
+        "title": "camel wool coat & satin skirt",
+        "items": [
+          {
+            "label": "long wool coat",
+            "url": "https://www.amazon.com/dp/B0DBVX8G3F?tag=lumiereprive-20"
+          },
+          {
+            "label": "wool-blend turtleneck",
+            "url": "https://www.amazon.com/dp/B0F9L1Y3JS?tag=lumiereprive-20"
+          },
+          {
+            "label": "satin maxi skirt",
+            "url": "https://www.amazon.com/dp/B0C6QZ72RY?tag=lumiereprive-20"
+          },
+          {
+            "label": "kitten heels",
+            "url": "https://www.amazon.com/dp/B0CQN4YF3L?tag=lumiereprive-20"
+          },
+          {
+            "label": "top-handle bag",
+            "url": "https://www.amazon.com/dp/B0GCVNR33Y?tag=lumiereprive-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumiereprive/outfit11.jpg",
+        "title": "emerald satin & trench",
+        "items": [
+          {
+            "label": "satin slip midi dress",
+            "url": "https://www.amazon.com/dp/B0C27BCG1X?tag=lumiereprive-20"
+          },
+          {
+            "label": "trench with fur collar",
+            "url": "https://www.amazon.com/dp/B0DSPVNXD5?tag=lumiereprive-20"
+          },
+          {
+            "label": "slingback kitten heels",
+            "url": "https://www.amazon.com/dp/B09YH6FV6V?tag=lumiereprive-20"
+          },
+          {
+            "label": "pearl studs",
+            "url": "https://www.amazon.com/dp/B071DZ3KYC?tag=lumiereprive-20"
+          },
+          {
+            "label": "top-handle satchel",
+            "url": "https://www.amazon.com/dp/B075JCYWJY?tag=lumiereprive-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumiereprive/outfit12.jpg",
+        "title": "grey fur shawl & loafers",
+        "items": [
+          {
+            "label": "wool coat with fur shawl collar",
+            "url": "https://www.amazon.com/dp/B0FSRZB7SL?tag=lumiereprive-20"
+          },
+          {
+            "label": "cable-knit sweater",
+            "url": "https://www.amazon.com/dp/B07QC4H63J?tag=lumiereprive-20"
+          },
+          {
+            "label": "satin midi skirt",
+            "url": "https://www.amazon.com/dp/B0GKWPYFBZ?tag=lumiereprive-20"
+          },
+          {
+            "label": "platform loafers",
+            "url": "https://www.amazon.com/dp/B0CB5YJ8Z4?tag=lumiereprive-20"
+          },
+          {
+            "label": "pearl studs",
+            "url": "https://www.amazon.com/dp/B071DZ3KYC?tag=lumiereprive-20"
+          },
+          {
+            "label": "top-handle bag",
+            "url": "https://www.amazon.com/dp/B0GCVNR33Y?tag=lumiereprive-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumiereprive/outfit13.jpg",
+        "title": "camel coat & satin skirt",
+        "items": [
+          {
+            "label": "long wool coat",
+            "url": "https://www.amazon.com/dp/B0DBVX8G3F?tag=lumiereprive-20"
+          },
+          {
+            "label": "fine-knit turtleneck",
+            "url": "https://www.amazon.com/dp/B0F9L1Y3JS?tag=lumiereprive-20"
+          },
+          {
+            "label": "satin maxi skirt",
+            "url": "https://www.amazon.com/dp/B0C6QZ72RY?tag=lumiereprive-20"
+          },
+          {
+            "label": "slingback kitten heels",
+            "url": "https://www.amazon.com/dp/B09YH6FV6V?tag=lumiereprive-20"
+          },
+          {
+            "label": "top-handle bag",
+            "url": "https://www.amazon.com/dp/B0GCVNR33Y?tag=lumiereprive-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumiereprive/outfit14.jpg",
+        "title": "shawl collar coat & loafers",
+        "items": [
+          {
+            "label": "wool coat with faux fur shawl collar",
+            "url": "https://www.amazon.com/dp/B0FSRZB7SL?tag=lumiereprive-20"
+          },
+          {
+            "label": "cable-knit sweater",
+            "url": "https://www.amazon.com/dp/B07QC4H63J?tag=lumiereprive-20"
+          },
+          {
+            "label": "satin midi skirt",
+            "url": "https://www.amazon.com/dp/B0GKWPYFBZ?tag=lumiereprive-20"
+          },
+          {
+            "label": "structured satchel",
+            "url": "https://www.amazon.com/dp/B075JCYWJY?tag=lumiereprive-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumiereprive/outfit15.jpg",
+        "title": "velvet dress & gloves",
+        "items": [
+          {
+            "label": "velvet cocktail dress",
+            "url": "https://www.amazon.com/dp/B0CMQLGHKY?tag=lumiereprive-20"
+          },
+          {
+            "label": "satin opera gloves",
+            "url": "https://www.amazon.com/dp/B072M4JKCP?tag=lumiereprive-20"
+          },
+          {
+            "label": "pearl necklace",
+            "url": "https://www.amazon.com/dp/B073P9HHBH?tag=lumiereprive-20"
+          },
+          {
+            "label": "slingback stiletto pumps",
+            "url": "https://www.amazon.com/dp/B0CNVHB128?tag=lumiereprive-20"
+          },
+          {
+            "label": "top-handle bag",
+            "url": "https://www.amazon.com/dp/B0GCVNR33Y?tag=lumiereprive-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumiereprive/outfit16.jpg",
+        "title": "slip dress & trench",
+        "items": [
+          {
+            "label": "satin slip midi dress",
+            "url": "https://www.amazon.com/dp/B0C27BCG1X?tag=lumiereprive-20"
+          },
+          {
+            "label": "trench with faux fur collar",
+            "url": "https://www.amazon.com/dp/B0DSPVNXD5?tag=lumiereprive-20"
+          },
+          {
+            "label": "pointed kitten heels",
+            "url": "https://www.amazon.com/dp/B0CQN4YF3L?tag=lumiereprive-20"
+          },
+          {
+            "label": "structured satchel",
+            "url": "https://www.amazon.com/dp/B075JCYWJY?tag=lumiereprive-20"
+          }
+        ]
+      }
     ],
-    "title": "leather & ushanka"
-   },
-   {
-    "img": "/lumiereprivate/outfit3.jpg",
-    "items": [
-     {
-      "label": "black suede belted coat with fur trim",
-      "url": "https://www.amazon.com/dp/B0DCS8M8HV?tag=lumiereprivate-20"
-     },
-     {
-      "label": "tan cossack faux fur hat",
-      "url": "https://www.amazon.com/dp/B07GF4CDPG?tag=lumiereprivate-20"
-     },
-     {
-      "label": "faux leather leggings",
-      "url": "https://www.amazon.com/dp/B07Z9Q698T?tag=lumiereprivate-20"
-     },
-     {
-      "label": "black block-heel knee boots",
-      "url": "https://www.amazon.com/dp/B07G3WRY7T?tag=lumiereprivate-20"
-     },
-     {
-      "label": "black leather gloves",
-      "url": "https://www.amazon.com/dp/B077CNN97N?tag=lumiereprivate-20"
-     }
+    "bg": "#ece4d6"
+  },
+  "lumierepriv": {
+    "name": "lumière",
+    "tagline": "streetwear outfit ideas",
+    "outfits": [
+      {
+        "img": "/lumierepriv/outfit1.jpg",
+        "title": "the black puffer",
+        "items": [
+          {
+            "label": "black cropped puffer",
+            "url": "https://www.amazon.com/dp/B09GFM15Y9?tag=lumierepriv-20"
+          },
+          {
+            "label": "oversized hoodie",
+            "url": "https://www.amazon.com/dp/B0C7BF5SBF?tag=lumierepriv-20"
+          },
+          {
+            "label": "wide-leg jeans",
+            "url": "https://www.amazon.com/dp/B0D4QFSLP3?tag=lumierepriv-20"
+          },
+          {
+            "label": "chunky white sneakers",
+            "url": "https://www.amazon.com/dp/B0BLGSHFYC?tag=lumierepriv-20"
+          },
+          {
+            "label": "black carhartt beanie",
+            "url": "https://www.amazon.com/dp/B09SZBTJ68?tag=lumierepriv-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumierepriv/outfit2.jpg",
+        "title": "the cozy hoodie",
+        "items": [
+          {
+            "label": "oversized hoodie",
+            "url": "https://www.amazon.com/dp/B0C65S55Q2?tag=lumierepriv-20"
+          },
+          {
+            "label": "levi's baggy jeans",
+            "url": "https://www.amazon.com/dp/B0DJWQ83LJ?tag=lumierepriv-20"
+          },
+          {
+            "label": "new balance 327",
+            "url": "https://www.amazon.com/dp/B0B8B4CRHF?tag=lumierepriv-20"
+          },
+          {
+            "label": "cream carhartt beanie",
+            "url": "https://www.amazon.com/dp/B07QNS3HZJ?tag=lumierepriv-20"
+          },
+          {
+            "label": "crossbody bag",
+            "url": "https://www.amazon.com/dp/B0DSPR24RD?tag=lumierepriv-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumierepriv/outfit3.jpg",
+        "title": "the long puffer",
+        "items": [
+          {
+            "label": "long puffer coat",
+            "url": "https://www.amazon.com/dp/B0D6YXDSQQ?tag=lumierepriv-20"
+          },
+          {
+            "label": "oversized hoodie",
+            "url": "https://www.amazon.com/dp/B0C65S55Q2?tag=lumierepriv-20"
+          },
+          {
+            "label": "washed black baggy jeans",
+            "url": "https://www.amazon.com/dp/B0DQ4X8HR1?tag=lumierepriv-20"
+          },
+          {
+            "label": "new balance 327",
+            "url": "https://www.amazon.com/dp/B0B8B4CRHF?tag=lumierepriv-20"
+          },
+          {
+            "label": "black carhartt beanie",
+            "url": "https://www.amazon.com/dp/B09SZBTJ68?tag=lumierepriv-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumierepriv/outfit4.jpg",
+        "title": "the light wash",
+        "items": [
+          {
+            "label": "cropped funnel-neck puffer",
+            "url": "https://www.amazon.com/dp/B0B8YV5ST6?tag=lumierepriv-20"
+          },
+          {
+            "label": "oversized hoodie",
+            "url": "https://www.amazon.com/dp/B0C7BF5SBF?tag=lumierepriv-20"
+          },
+          {
+            "label": "light-wash straight jeans",
+            "url": "https://www.amazon.com/dp/B0DT63VW3J?tag=lumierepriv-20"
+          },
+          {
+            "label": "skechers d'lites",
+            "url": "https://www.amazon.com/dp/B014GNJS22?tag=lumierepriv-20"
+          },
+          {
+            "label": "cream carhartt beanie",
+            "url": "https://www.amazon.com/dp/B07QNS3HZJ?tag=lumierepriv-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumierepriv/outfit5.jpg",
+        "title": "long parka & baggy jeans",
+        "items": [
+          {
+            "label": "long down parka",
+            "url": "https://www.amazon.com/dp/B0CMX79YM8?tag=lumierepriv-20"
+          },
+          {
+            "label": "oversized hoodie",
+            "url": "https://www.amazon.com/dp/B0C65S55Q2?tag=lumierepriv-20"
+          },
+          {
+            "label": "baggy jeans",
+            "url": "https://www.amazon.com/dp/B0DJWQ83LJ?tag=lumierepriv-20"
+          },
+          {
+            "label": "retro sneakers",
+            "url": "https://www.amazon.com/dp/B0B8B4CRHF?tag=lumierepriv-20"
+          },
+          {
+            "label": "watch cap beanie",
+            "url": "https://www.amazon.com/dp/B07QNS3HZJ?tag=lumierepriv-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumierepriv/outfit6.jpg",
+        "title": "cream crop puffer & platforms",
+        "items": [
+          {
+            "label": "cropped puffer jacket",
+            "url": "https://www.amazon.com/dp/B09GFM15Y9?tag=lumierepriv-20"
+          },
+          {
+            "label": "oversized hoodie",
+            "url": "https://www.amazon.com/dp/B0C7BF5SBF?tag=lumierepriv-20"
+          },
+          {
+            "label": "wide-leg jeans",
+            "url": "https://www.amazon.com/dp/B0D4QFSLP3?tag=lumierepriv-20"
+          },
+          {
+            "label": "platform sneakers",
+            "url": "https://www.amazon.com/dp/B0BLGSHFYC?tag=lumierepriv-20"
+          },
+          {
+            "label": "rib knit beanie",
+            "url": "https://www.amazon.com/dp/B09SZBTJ68?tag=lumierepriv-20"
+          },
+          {
+            "label": "crossbody bag",
+            "url": "https://www.amazon.com/dp/B0DSPR24RD?tag=lumierepriv-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumierepriv/outfit7.jpg",
+        "title": "long puffer & wide leg",
+        "items": [
+          {
+            "label": "long puffer coat",
+            "url": "https://www.amazon.com/dp/B0D6YXDSQQ?tag=lumierepriv-20"
+          },
+          {
+            "label": "oversized hoodie",
+            "url": "https://www.amazon.com/dp/B0C65S55Q2?tag=lumierepriv-20"
+          },
+          {
+            "label": "wide-leg jeans",
+            "url": "https://www.amazon.com/dp/B0DQ4X8HR1?tag=lumierepriv-20"
+          },
+          {
+            "label": "chunky sneakers",
+            "url": "https://www.amazon.com/dp/B014GNJS22?tag=lumierepriv-20"
+          },
+          {
+            "label": "rib knit beanie",
+            "url": "https://www.amazon.com/dp/B09SZBTJ68?tag=lumierepriv-20"
+          }
+        ]
+      },
+      {
+        "img": "/lumierepriv/outfit8.jpg",
+        "title": "black puffer & straight jeans",
+        "items": [
+          {
+            "label": "cropped puffer jacket",
+            "url": "https://www.amazon.com/dp/B0B8YV5ST6?tag=lumierepriv-20"
+          },
+          {
+            "label": "oversized hoodie",
+            "url": "https://www.amazon.com/dp/B0C7BF5SBF?tag=lumierepriv-20"
+          },
+          {
+            "label": "straight-leg jeans",
+            "url": "https://www.amazon.com/dp/B0DT63VW3J?tag=lumierepriv-20"
+          },
+          {
+            "label": "retro sneakers",
+            "url": "https://www.amazon.com/dp/B0B8B4CRHF?tag=lumierepriv-20"
+          },
+          {
+            "label": "watch cap beanie",
+            "url": "https://www.amazon.com/dp/B07QNS3HZJ?tag=lumierepriv-20"
+          },
+          {
+            "label": "crossbody bag",
+            "url": "https://www.amazon.com/dp/B0DSPR24RD?tag=lumierepriv-20"
+          }
+        ]
+      }
     ],
-    "title": "suede & cossack hat"
-   },
-   {
-    "img": "/lumiereprivate/outfit4.jpg",
-    "items": [
-     {
-      "label": "long brown faux fur coat",
-      "url": "https://www.amazon.com/dp/B0HQ6DNYPB?tag=lumiereprivate-20"
-     },
-     {
-      "label": "black fitted turtleneck",
-      "url": "https://www.amazon.com/dp/B07QGB9B9Z?tag=lumiereprivate-20"
-     },
-     {
-      "label": "faux leather leggings",
-      "url": "https://www.amazon.com/dp/B07Z9Q698T?tag=lumiereprivate-20"
-     },
-     {
-      "label": "black suede over-the-knee boots",
-      "url": "https://www.amazon.com/dp/B0756SS7HN?tag=lumiereprivate-20"
-     },
-     {
-      "label": "black faux fur collar scarf",
-      "url": "https://www.amazon.com/dp/B07RVNRWFN?tag=lumiereprivate-20"
-     }
+    "bg": "#cdcbc6"
+  },
+  "victorialfinds": {
+    "name": "victoria's finds",
+    "tagline": "cozy winter outfit ideas",
+    "outfits": [
+      {
+        "img": "/victorialfinds/outfit1.jpg",
+        "title": "the cable knit",
+        "items": [
+          {
+            "label": "oversized cable knit sweater",
+            "url": "https://www.amazon.com/dp/B0D9RPX853?tag=victorialfinds-20"
+          },
+          {
+            "label": "fleece-lined sheer tights",
+            "url": "https://www.amazon.com/dp/B0HGPVZRHS?tag=victorialfinds-20"
+          },
+          {
+            "label": "platform mini boots",
+            "url": "https://www.amazon.com/dp/B0D9X1B773?tag=victorialfinds-20"
+          },
+          {
+            "label": "satin-lined beanie",
+            "url": "https://www.amazon.com/dp/B099PTMWJR?tag=victorialfinds-20"
+          }
+        ]
+      },
+      {
+        "img": "/victorialfinds/outfit2.jpg",
+        "title": "the sweater dress",
+        "items": [
+          {
+            "label": "cable knit sweater dress",
+            "url": "https://www.amazon.com/dp/B0C7ML6TR3?tag=victorialfinds-20"
+          },
+          {
+            "label": "fleece-lined sheer tights",
+            "url": "https://www.amazon.com/dp/B0BBG5B1G8?tag=victorialfinds-20"
+          },
+          {
+            "label": "cable knit thigh-high socks",
+            "url": "https://www.amazon.com/dp/B097RNW3WM?tag=victorialfinds-20"
+          },
+          {
+            "label": "sheepskin mini boots",
+            "url": "https://www.amazon.com/dp/B0DCC886RP?tag=victorialfinds-20"
+          },
+          {
+            "label": "fluffy earmuffs",
+            "url": "https://www.amazon.com/dp/B0CBTWZHWS?tag=victorialfinds-20"
+          }
+        ]
+      },
+      {
+        "img": "/victorialfinds/outfit3.jpg",
+        "title": "the puffer & denim",
+        "items": [
+          {
+            "label": "cropped puffer jacket",
+            "url": "https://www.amazon.com/dp/B09GFM15Y9?tag=victorialfinds-20"
+          },
+          {
+            "label": "long sleeve bodysuit",
+            "url": "https://www.amazon.com/dp/B0F93BYQ6P?tag=victorialfinds-20"
+          },
+          {
+            "label": "levi's wide-leg jeans",
+            "url": "https://www.amazon.com/dp/B0DJWP9BMB?tag=victorialfinds-20"
+          },
+          {
+            "label": "suede platform mini boots",
+            "url": "https://www.amazon.com/dp/B0HDVDVLVL?tag=victorialfinds-20"
+          },
+          {
+            "label": "satin-lined beanie",
+            "url": "https://www.amazon.com/dp/B099PTMWJR?tag=victorialfinds-20"
+          }
+        ]
+      },
+      {
+        "img": "/victorialfinds/outfit4.jpg",
+        "title": "the lounge set",
+        "items": [
+          {
+            "label": "ribbed knit lounge set",
+            "url": "https://www.amazon.com/dp/B0F93RVR91?tag=victorialfinds-20"
+          },
+          {
+            "label": "fleece-lined leg warmers",
+            "url": "https://www.amazon.com/dp/B0D99Q8RRG?tag=victorialfinds-20"
+          },
+          {
+            "label": "platform mini boots",
+            "url": "https://www.amazon.com/dp/B0D9X1B773?tag=victorialfinds-20"
+          },
+          {
+            "label": "fluffy earmuffs",
+            "url": "https://www.amazon.com/dp/B0CBTWZHWS?tag=victorialfinds-20"
+          }
+        ]
+      },
+      {
+        "img": "/victorialfinds/outfit5.jpg",
+        "title": "cream sweater dress & sheepskin",
+        "items": [
+          {
+            "label": "cable-knit sweater dress",
+            "url": "https://www.amazon.com/dp/B09H41P9J4?tag=victorialfinds-20"
+          },
+          {
+            "label": "fleece-lined tights",
+            "url": "https://www.amazon.com/dp/B0HGPVZRHS?tag=victorialfinds-20"
+          },
+          {
+            "label": "sheepskin mini boots",
+            "url": "https://www.amazon.com/dp/B0DCC886RP?tag=victorialfinds-20"
+          },
+          {
+            "label": "satin-lined beanie",
+            "url": "https://www.amazon.com/dp/B099PTMWJR?tag=victorialfinds-20"
+          }
+        ]
+      },
+      {
+        "img": "/victorialfinds/outfit6.jpg",
+        "title": "grey lounge set & earmuffs",
+        "items": [
+          {
+            "label": "knit lounge set",
+            "url": "https://www.amazon.com/dp/B0F93RVR91?tag=victorialfinds-20"
+          },
+          {
+            "label": "fleece leg warmers",
+            "url": "https://www.amazon.com/dp/B0D99Q8RRG?tag=victorialfinds-20"
+          },
+          {
+            "label": "suede mini boots",
+            "url": "https://www.amazon.com/dp/B0D9X1B773?tag=victorialfinds-20"
+          },
+          {
+            "label": "fluffy earmuffs",
+            "url": "https://www.amazon.com/dp/B0CBTWZHWS?tag=victorialfinds-20"
+          }
+        ]
+      },
+      {
+        "img": "/victorialfinds/outfit7.jpg",
+        "title": "brown turtleneck dress & knee socks",
+        "items": [
+          {
+            "label": "turtleneck sweater dress",
+            "url": "https://www.amazon.com/dp/B0C7ML6TR3?tag=victorialfinds-20"
+          },
+          {
+            "label": "fleece-lined tights",
+            "url": "https://www.amazon.com/dp/B0BBG5B1G8?tag=victorialfinds-20"
+          },
+          {
+            "label": "over-the-knee knit socks",
+            "url": "https://www.amazon.com/dp/B097RNW3WM?tag=victorialfinds-20"
+          },
+          {
+            "label": "suede mini boots",
+            "url": "https://www.amazon.com/dp/B0HDVDVLVL?tag=victorialfinds-20"
+          }
+        ]
+      },
+      {
+        "img": "/victorialfinds/outfit8.jpg",
+        "title": "oatmeal knit & wide-leg jeans",
+        "items": [
+          {
+            "label": "cable knit sweater",
+            "url": "https://www.amazon.com/dp/B0D9RPX853?tag=victorialfinds-20"
+          },
+          {
+            "label": "layering bodysuit",
+            "url": "https://www.amazon.com/dp/B0F93BYQ6P?tag=victorialfinds-20"
+          },
+          {
+            "label": "wide-leg jeans",
+            "url": "https://www.amazon.com/dp/B0DJWP9BMB?tag=victorialfinds-20"
+          },
+          {
+            "label": "sheepskin mini boots",
+            "url": "https://www.amazon.com/dp/B0DCC886RP?tag=victorialfinds-20"
+          },
+          {
+            "label": "fluffy earmuffs",
+            "url": "https://www.amazon.com/dp/B0CBTWZHWS?tag=victorialfinds-20"
+          }
+        ]
+      }
     ],
-    "title": "the long brown fur"
-   }
-  ],
-  "bg": "#c9b9a7"
- },
- "lumiereprive": {
-  "name": "lumière",
-  "tagline": "old money outfit ideas",
-  "outfits": [
-   {
-    "img": "/lumiereprive/outfit1.jpg",
-    "title": "camel coat & satin",
-    "items": [
-     {
-      "label": "camel wool coat",
-      "url": "https://www.amazon.com/dp/B0DBVX8G3F?tag=lumiereprive-20"
-     },
-     {
-      "label": "champagne satin midi skirt",
-      "url": "https://www.amazon.com/dp/B0GKWPYFBZ?tag=lumiereprive-20"
-     },
-     {
-      "label": "cream knit turtleneck",
-      "url": "https://www.amazon.com/dp/B0F9L1Y3JS?tag=lumiereprive-20"
-     },
-     {
-      "label": "pearl necklace",
-      "url": "https://www.amazon.com/dp/B073P9HHBH?tag=lumiereprive-20"
-     },
-     {
-      "label": "navy kitten heels",
-      "url": "https://www.amazon.com/dp/B0CQN4YF3L?tag=lumiereprive-20"
-     }
-    ]
-   },
-   {
-    "img": "/lumiereprive/outfit2.jpg",
-    "title": "black velvet evening",
-    "items": [
-     {
-      "label": "black velvet midi dress",
-      "url": "https://www.amazon.com/dp/B0CMQLGHKY?tag=lumiereprive-20"
-     },
-     {
-      "label": "satin opera gloves",
-      "url": "https://www.amazon.com/dp/B072M4JKCP?tag=lumiereprive-20"
-     },
-     {
-      "label": "pearl stud earrings",
-      "url": "https://www.amazon.com/dp/B071DZ3KYC?tag=lumiereprive-20"
-     },
-     {
-      "label": "black slingback kitten heels",
-      "url": "https://www.amazon.com/dp/B09YH6FV6V?tag=lumiereprive-20"
-     },
-     {
-      "label": "tan top-handle bag",
-      "url": "https://www.amazon.com/dp/B0GCVNR33Y?tag=lumiereprive-20"
-     }
-    ]
-   },
-   {
-    "img": "/lumiereprive/outfit3.jpg",
-    "title": "champagne slip & fur",
-    "items": [
-     {
-      "label": "champagne satin slip dress",
-      "url": "https://www.amazon.com/dp/B0C27BCG1X?tag=lumiereprive-20"
-     },
-     {
-      "label": "black faux fur collar coat",
-      "url": "https://www.amazon.com/dp/B0DSPVNXD5?tag=lumiereprive-20"
-     },
-     {
-      "label": "satin opera gloves",
-      "url": "https://www.amazon.com/dp/B072M4JKCP?tag=lumiereprive-20"
-     },
-     {
-      "label": "pearl stud earrings",
-      "url": "https://www.amazon.com/dp/B071DZ3KYC?tag=lumiereprive-20"
-     },
-     {
-      "label": "black slingback heels",
-      "url": "https://www.amazon.com/dp/B0CNVHB128?tag=lumiereprive-20"
-     }
-    ]
-   },
-   {
-    "img": "/lumiereprive/outfit4.jpg",
-    "title": "black satin & pearls",
-    "items": [
-     {
-      "label": "black fur shawl collar coat",
-      "url": "https://www.amazon.com/dp/B0FSRZB7SL?tag=lumiereprive-20"
-     },
-     {
-      "label": "black fitted turtleneck",
-      "url": "https://www.amazon.com/dp/B07QD31RD4?tag=lumiereprive-20"
-     },
-     {
-      "label": "black satin maxi skirt",
-      "url": "https://www.amazon.com/dp/B0C6QZ72RY?tag=lumiereprive-20"
-     },
-     {
-      "label": "pearl necklace",
-      "url": "https://www.amazon.com/dp/B073P9HHBH?tag=lumiereprive-20"
-     },
-     {
-      "label": "black slingback kitten heels",
-      "url": "https://www.amazon.com/dp/B09YH6FV6V?tag=lumiereprive-20"
-     }
-    ]
-   },
-   {
-    "img": "/lumiereprive/outfit5.jpg",
-    "title": "cable knit & satin",
-    "items": [
-     {
-      "label": "cream cable-knit sweater",
-      "url": "https://www.amazon.com/dp/B07QC4H63J?tag=lumiereprive-20"
-     },
-     {
-      "label": "satin midi skirt",
-      "url": "https://www.amazon.com/dp/B09QPXMP1P?tag=lumiereprive-20"
-     },
-     {
-      "label": "chunky platform loafers",
-      "url": "https://www.amazon.com/dp/B0CB5YJ8Z4?tag=lumiereprive-20"
-     },
-     {
-      "label": "structured top-handle satchel",
-      "url": "https://www.amazon.com/dp/B075JCYWJY?tag=lumiereprive-20"
-     }
-    ]
-   },
-   {
-    "img": "/lumiereprive/outfit6.jpg",
-    "title": "trench & fur collar",
-    "items": [
-     {
-      "label": "trench coat with faux fur collar",
-      "url": "https://www.amazon.com/dp/B0DSPVNXD5?tag=lumiereprive-20"
-     },
-     {
-      "label": "fine-knit turtleneck",
-      "url": "https://www.amazon.com/dp/B0F9L1Y3JS?tag=lumiereprive-20"
-     },
-     {
-      "label": "ivory satin midi skirt",
-      "url": "https://www.amazon.com/dp/B0GKWPYFBZ?tag=lumiereprive-20"
-     },
-     {
-      "label": "slingback kitten heels",
-      "url": "https://www.amazon.com/dp/B09YH6FV6V?tag=lumiereprive-20"
-     },
-     {
-      "label": "freshwater pearl necklace",
-      "url": "https://www.amazon.com/dp/B073P9HHBH?tag=lumiereprive-20"
-     }
-    ]
-   },
-   {
-    "img": "/lumiereprive/outfit7.jpg",
-    "title": "fur shawl evening",
-    "items": [
-     {
-      "label": "wool coat with faux fur shawl collar",
-      "url": "https://www.amazon.com/dp/B0FSRZB7SL?tag=lumiereprive-20"
-     },
-     {
-      "label": "satin slip midi dress",
-      "url": "https://www.amazon.com/dp/B0C27BCG1X?tag=lumiereprive-20"
-     },
-     {
-      "label": "slingback stiletto pumps",
-      "url": "https://www.amazon.com/dp/B0CNVHB128?tag=lumiereprive-20"
-     },
-     {
-      "label": "pearl stud earrings",
-      "url": "https://www.amazon.com/dp/B071DZ3KYC?tag=lumiereprive-20"
-     }
-    ]
-   },
-   {
-    "img": "/lumiereprive/outfit8.jpg",
-    "title": "camel coat & brown satin",
-    "items": [
-     {
-      "label": "long camel wool coat",
-      "url": "https://www.amazon.com/dp/B0DBVX8G3F?tag=lumiereprive-20"
-     },
-     {
-      "label": "lightweight turtleneck",
-      "url": "https://www.amazon.com/dp/B07QD31RD4?tag=lumiereprive-20"
-     },
-     {
-      "label": "satin maxi skirt",
-      "url": "https://www.amazon.com/dp/B0C6QZ72RY?tag=lumiereprive-20"
-     },
-     {
-      "label": "pointed-toe kitten heels",
-      "url": "https://www.amazon.com/dp/B0CQN4YF3L?tag=lumiereprive-20"
-     },
-     {
-      "label": "top-handle bag",
-      "url": "https://www.amazon.com/dp/B0GCVNR33Y?tag=lumiereprive-20"
-     }
-    ]
-   },
-   {
-    "img": "/lumiereprive/outfit9.jpg",
-    "title": "burgundy velvet evening",
-    "items": [
-     {
-      "label": "velvet cocktail dress",
-      "url": "https://www.amazon.com/dp/B0CMQLGHKY?tag=lumiereprive-20"
-     },
-     {
-      "label": "satin opera gloves",
-      "url": "https://www.amazon.com/dp/B072M4JKCP?tag=lumiereprive-20"
-     },
-     {
-      "label": "pearl necklace",
-      "url": "https://www.amazon.com/dp/B073P9HHBH?tag=lumiereprive-20"
-     },
-     {
-      "label": "slingback stiletto pumps",
-      "url": "https://www.amazon.com/dp/B0CNVHB128?tag=lumiereprive-20"
-     },
-     {
-      "label": "faux fur collar scarf",
-      "url": "https://www.amazon.com/dp/B07RVNRWFN?tag=lumiereprive-20"
-     }
-    ]
-   },
-   {
-    "img": "/lumiereprive/outfit10.jpg",
-    "title": "camel wool coat & satin skirt",
-    "items": [
-     {
-      "label": "long wool coat",
-      "url": "https://www.amazon.com/dp/B0DBVX8G3F?tag=lumiereprive-20"
-     },
-     {
-      "label": "wool-blend turtleneck",
-      "url": "https://www.amazon.com/dp/B0F9L1Y3JS?tag=lumiereprive-20"
-     },
-     {
-      "label": "satin maxi skirt",
-      "url": "https://www.amazon.com/dp/B0C6QZ72RY?tag=lumiereprive-20"
-     },
-     {
-      "label": "kitten heels",
-      "url": "https://www.amazon.com/dp/B0CQN4YF3L?tag=lumiereprive-20"
-     },
-     {
-      "label": "top-handle bag",
-      "url": "https://www.amazon.com/dp/B0GCVNR33Y?tag=lumiereprive-20"
-     }
-    ]
-   },
-   {
-    "img": "/lumiereprive/outfit11.jpg",
-    "title": "emerald satin & trench",
-    "items": [
-     {
-      "label": "satin slip midi dress",
-      "url": "https://www.amazon.com/dp/B0C27BCG1X?tag=lumiereprive-20"
-     },
-     {
-      "label": "trench with fur collar",
-      "url": "https://www.amazon.com/dp/B0DSPVNXD5?tag=lumiereprive-20"
-     },
-     {
-      "label": "slingback kitten heels",
-      "url": "https://www.amazon.com/dp/B09YH6FV6V?tag=lumiereprive-20"
-     },
-     {
-      "label": "pearl studs",
-      "url": "https://www.amazon.com/dp/B071DZ3KYC?tag=lumiereprive-20"
-     },
-     {
-      "label": "top-handle satchel",
-      "url": "https://www.amazon.com/dp/B075JCYWJY?tag=lumiereprive-20"
-     }
-    ]
-   },
-   {
-    "img": "/lumiereprive/outfit12.jpg",
-    "title": "grey fur shawl & loafers",
-    "items": [
-     {
-      "label": "wool coat with fur shawl collar",
-      "url": "https://www.amazon.com/dp/B0FSRZB7SL?tag=lumiereprive-20"
-     },
-     {
-      "label": "cable-knit sweater",
-      "url": "https://www.amazon.com/dp/B07QC4H63J?tag=lumiereprive-20"
-     },
-     {
-      "label": "satin midi skirt",
-      "url": "https://www.amazon.com/dp/B0GKWPYFBZ?tag=lumiereprive-20"
-     },
-     {
-      "label": "platform loafers",
-      "url": "https://www.amazon.com/dp/B0CB5YJ8Z4?tag=lumiereprive-20"
-     },
-     {
-      "label": "pearl studs",
-      "url": "https://www.amazon.com/dp/B071DZ3KYC?tag=lumiereprive-20"
-     },
-     {
-      "label": "top-handle bag",
-      "url": "https://www.amazon.com/dp/B0GCVNR33Y?tag=lumiereprive-20"
-     }
-    ]
-   }
-  ],
-  "bg": "#ece4d6"
- },
- "lumierepriv": {
-  "name": "lumière",
-  "tagline": "streetwear outfit ideas",
-  "outfits": [
-   {
-    "img": "/lumierepriv/outfit1.jpg",
-    "title": "the black puffer",
-    "items": [
-     {
-      "label": "black cropped puffer",
-      "url": "https://www.amazon.com/dp/B09GFM15Y9?tag=lumierepriv-20"
-     },
-     {
-      "label": "oversized hoodie",
-      "url": "https://www.amazon.com/dp/B0C7BF5SBF?tag=lumierepriv-20"
-     },
-     {
-      "label": "wide-leg jeans",
-      "url": "https://www.amazon.com/dp/B0D4QFSLP3?tag=lumierepriv-20"
-     },
-     {
-      "label": "chunky white sneakers",
-      "url": "https://www.amazon.com/dp/B0BLGSHFYC?tag=lumierepriv-20"
-     },
-     {
-      "label": "black carhartt beanie",
-      "url": "https://www.amazon.com/dp/B09SZBTJ68?tag=lumierepriv-20"
-     }
-    ]
-   },
-   {
-    "img": "/lumierepriv/outfit2.jpg",
-    "title": "the cozy hoodie",
-    "items": [
-     {
-      "label": "oversized hoodie",
-      "url": "https://www.amazon.com/dp/B0C65S55Q2?tag=lumierepriv-20"
-     },
-     {
-      "label": "levi's baggy jeans",
-      "url": "https://www.amazon.com/dp/B0DJWQ83LJ?tag=lumierepriv-20"
-     },
-     {
-      "label": "new balance 327",
-      "url": "https://www.amazon.com/dp/B0B8B4CRHF?tag=lumierepriv-20"
-     },
-     {
-      "label": "cream carhartt beanie",
-      "url": "https://www.amazon.com/dp/B07QNS3HZJ?tag=lumierepriv-20"
-     },
-     {
-      "label": "crossbody bag",
-      "url": "https://www.amazon.com/dp/B0DSPR24RD?tag=lumierepriv-20"
-     }
-    ]
-   },
-   {
-    "img": "/lumierepriv/outfit3.jpg",
-    "title": "the long puffer",
-    "items": [
-     {
-      "label": "long puffer coat",
-      "url": "https://www.amazon.com/dp/B0D6YXDSQQ?tag=lumierepriv-20"
-     },
-     {
-      "label": "oversized hoodie",
-      "url": "https://www.amazon.com/dp/B0C65S55Q2?tag=lumierepriv-20"
-     },
-     {
-      "label": "washed black baggy jeans",
-      "url": "https://www.amazon.com/dp/B0DQ4X8HR1?tag=lumierepriv-20"
-     },
-     {
-      "label": "new balance 327",
-      "url": "https://www.amazon.com/dp/B0B8B4CRHF?tag=lumierepriv-20"
-     },
-     {
-      "label": "black carhartt beanie",
-      "url": "https://www.amazon.com/dp/B09SZBTJ68?tag=lumierepriv-20"
-     }
-    ]
-   },
-   {
-    "img": "/lumierepriv/outfit4.jpg",
-    "title": "the light wash",
-    "items": [
-     {
-      "label": "cropped funnel-neck puffer",
-      "url": "https://www.amazon.com/dp/B0B8YV5ST6?tag=lumierepriv-20"
-     },
-     {
-      "label": "oversized hoodie",
-      "url": "https://www.amazon.com/dp/B0C7BF5SBF?tag=lumierepriv-20"
-     },
-     {
-      "label": "light-wash straight jeans",
-      "url": "https://www.amazon.com/dp/B0DT63VW3J?tag=lumierepriv-20"
-     },
-     {
-      "label": "skechers d'lites",
-      "url": "https://www.amazon.com/dp/B014GNJS22?tag=lumierepriv-20"
-     },
-     {
-      "label": "cream carhartt beanie",
-      "url": "https://www.amazon.com/dp/B07QNS3HZJ?tag=lumierepriv-20"
-     }
-    ]
-   }
-  ],
-  "bg": "#cdcbc6"
- },
- "victorialfinds": {
-  "name": "victoria's finds",
-  "tagline": "cozy winter outfit ideas",
-  "outfits": [
-   {
-    "img": "/victorialfinds/outfit1.jpg",
-    "title": "the cable knit",
-    "items": [
-     {
-      "label": "oversized cable knit sweater",
-      "url": "https://www.amazon.com/dp/B0D9RPX853?tag=victorialfinds-20"
-     },
-     {
-      "label": "fleece-lined sheer tights",
-      "url": "https://www.amazon.com/dp/B0HGPVZRHS?tag=victorialfinds-20"
-     },
-     {
-      "label": "platform mini boots",
-      "url": "https://www.amazon.com/dp/B0D9X1B773?tag=victorialfinds-20"
-     },
-     {
-      "label": "satin-lined beanie",
-      "url": "https://www.amazon.com/dp/B099PTMWJR?tag=victorialfinds-20"
-     }
-    ]
-   },
-   {
-    "img": "/victorialfinds/outfit2.jpg",
-    "title": "the sweater dress",
-    "items": [
-     {
-      "label": "cable knit sweater dress",
-      "url": "https://www.amazon.com/dp/B0C7ML6TR3?tag=victorialfinds-20"
-     },
-     {
-      "label": "fleece-lined sheer tights",
-      "url": "https://www.amazon.com/dp/B0BBG5B1G8?tag=victorialfinds-20"
-     },
-     {
-      "label": "cable knit thigh-high socks",
-      "url": "https://www.amazon.com/dp/B097RNW3WM?tag=victorialfinds-20"
-     },
-     {
-      "label": "sheepskin mini boots",
-      "url": "https://www.amazon.com/dp/B0DCC886RP?tag=victorialfinds-20"
-     },
-     {
-      "label": "fluffy earmuffs",
-      "url": "https://www.amazon.com/dp/B0CBTWZHWS?tag=victorialfinds-20"
-     }
-    ]
-   },
-   {
-    "img": "/victorialfinds/outfit3.jpg",
-    "title": "the puffer & denim",
-    "items": [
-     {
-      "label": "cropped puffer jacket",
-      "url": "https://www.amazon.com/dp/B09GFM15Y9?tag=victorialfinds-20"
-     },
-     {
-      "label": "long sleeve bodysuit",
-      "url": "https://www.amazon.com/dp/B0F93BYQ6P?tag=victorialfinds-20"
-     },
-     {
-      "label": "levi's wide-leg jeans",
-      "url": "https://www.amazon.com/dp/B0DJWP9BMB?tag=victorialfinds-20"
-     },
-     {
-      "label": "suede platform mini boots",
-      "url": "https://www.amazon.com/dp/B0HDVDVLVL?tag=victorialfinds-20"
-     },
-     {
-      "label": "satin-lined beanie",
-      "url": "https://www.amazon.com/dp/B099PTMWJR?tag=victorialfinds-20"
-     }
-    ]
-   },
-   {
-    "img": "/victorialfinds/outfit4.jpg",
-    "title": "the lounge set",
-    "items": [
-     {
-      "label": "ribbed knit lounge set",
-      "url": "https://www.amazon.com/dp/B0F93RVR91?tag=victorialfinds-20"
-     },
-     {
-      "label": "fleece-lined leg warmers",
-      "url": "https://www.amazon.com/dp/B0D99Q8RRG?tag=victorialfinds-20"
-     },
-     {
-      "label": "platform mini boots",
-      "url": "https://www.amazon.com/dp/B0D9X1B773?tag=victorialfinds-20"
-     },
-     {
-      "label": "fluffy earmuffs",
-      "url": "https://www.amazon.com/dp/B0CBTWZHWS?tag=victorialfinds-20"
-     }
-    ]
-   }
-  ],
-  "bg": "#d6c8b6"
- }
+    "bg": "#d6c8b6"
+  }
 }
